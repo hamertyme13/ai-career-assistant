@@ -1,0 +1,8 @@
+streamlit
+openai
+python-dotenv
+pdfplumber
+sentence-transformers
+chromadb
+scikit-learn
+reportlab
