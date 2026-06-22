@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+
+.env
+
+chroma_db/
+
+downloads/
+
+.venv/
+venv/
+
+.DS_Store
